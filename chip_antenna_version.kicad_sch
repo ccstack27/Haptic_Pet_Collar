@@ -1,0 +1,15 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "8d6b68c6-b36e-420a-967e-4325f35b5d59")
+	(paper "A3")
+	(title_block
+		(title "CAT TRAINING COLLAR")
+		(date "2026-02-18")
+		(rev "1")
+		(company "EMBEDLYX")
+		(comment 1 "CAD BY: CC")
+	)
+	(lib_symbols)
+)

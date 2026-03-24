@@ -1,0 +1,9 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "crystal-FA_128_40_0000MF10Z_K3")(type "KiCad")(uri "${KIPRJMOD}/library/symbol/crystal-FA_128_40_0000MF10Z_K3.kicad_sym")(options "")(descr ""))
+  (lib (name "crystal-FC-135_32.7680KA-A0")(type "KiCad")(uri "${KIPRJMOD}/library/symbol/crystal-FC-135_32.7680KA-A0.kicad_sym")(options "")(descr ""))
+  (lib (name "TYPE-C_16PIN_2MD__073_")(type "KiCad")(uri "${KIPRJMOD}/library/symbol/TYPE-C_16PIN_2MD__073_.kicad_sym")(options "")(descr ""))
+  (lib (name "lipo-charger-BQ24073RGTR")(type "KiCad")(uri "${KIPRJMOD}/library/symbol/lipo-charger-BQ24073RGTR.kicad_sym")(options "")(descr ""))
+  (lib (name "tact-switch-SKRPACE010")(type "KiCad")(uri "${KIPRJMOD}/library/symbol/tact-switch-SKRPACE010.kicad_sym")(options "")(descr ""))
+  (lib (name "ESP32_C3_Antenna")(type "KiCad")(uri "${KIPRJMOD}/library/symbol/ESP32_C3_Antenna.kicad_sym")(options "")(descr ""))
+)
